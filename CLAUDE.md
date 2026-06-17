@@ -13,11 +13,9 @@ ev_charger_dashboard/
 ├── scripts/        start.bat
 ├── specs/          planning
 ├── docs/           documentation
-├── tests/          tests
-├── knowledge/      decisions, lessons learned
+├── knowledge/      lessons learned
 ├── prompts/        reusable AI prompts
-├── data/           data files
-└── assets/         images/diagrams
+└── .claude/        Claude-specific assets
 ```
 
 ## Key Files

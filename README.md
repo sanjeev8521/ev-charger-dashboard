@@ -33,11 +33,8 @@ ev_charger_dashboard/
 ├── scripts/          # Automation scripts
 ├── specs/            # Planning documents
 ├── docs/             # Documentation
-├── tests/            # Tests
-├── knowledge/        # Lessons learned and decisions
+├── knowledge/        # Lessons learned
 ├── prompts/          # Reusable AI prompts
-├── data/             # Project data
-├── assets/           # Images and diagrams
 └── .claude/          # Claude-specific assets
 ```
 

@@ -23,15 +23,6 @@ Thumbs.db
 # Logs
 *.log
 
-# Temporary / Scratch
-scratchpad/
-archive/
-
-# Exports
-data/exports/*.csv
-data/exports/*.png
-data/exports/*.json
-
 # Node (if ever used)
 node_modules/
 package-lock.json
